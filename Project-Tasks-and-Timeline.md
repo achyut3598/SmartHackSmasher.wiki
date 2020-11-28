@@ -51,6 +51,10 @@
     *For Demonstration Purposes, design a UI that shows the effects of the AI Modules and output controller by comparing a car that functions with it with one that functions without it.  
 
 # Timeline
+| Task  | Primary Developer | Start Date  | End Date |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 # Effort Matrix
 ![](https://raw.githubusercontent.com/achyut3598/SmartHackSmasher/master/Timeline%20and%20Milestones/EffortMatrix.PNG)
