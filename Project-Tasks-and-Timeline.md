@@ -3,40 +3,40 @@
 
 * Automated Car Sign Recognition Module supervised Algorithm
 
-  * Research algorithms that have been used in other real world applications for finding known trends in GPS data.
+  * Research algorithms that have been used in other real world applications for identifying what sign a road sign is and implement an AI system for this.
 
 * Automated Car Object Detection Module supervised Algorithm
 
-  * Implement a supervised AI Algorithm that when presented with a known set of data will present the expected trends to be found within it.
+  * Implement a supervised AI Algorithm that when presented with a known set of data of objects such as cars and trees can detect the object.
 
 * Automated Car GPS Module supervised Algorithm
 
-  * Implement a supervised AI Algorithm that when presented with a known set of data will present the expected trends to be found within it data. 
+  * Implement a supervised AI Algorithm that look at GPS data and identifies trends in it.
 
 ## Mathew's primarily responsible for the following tasks:
 
 * Automated Car Sign Recognition Module semi-supervised Algorithm
 
- * Research Machine Learning image recognition algorithms as well as find appropriate datasets of cars driving.
+    * Research Machine Learning image recognition algorithms that can work to identify road signs and implement it.
 
 * Automated Car Object Detection Module semi-supervised Algorithm
 
- * Research Machine Learning image recognition algorithms as well as find appropriate datasets of cars driving.
+    * Research Machine Learning object detection algorithm that can be used to help identify Objects on the road such as trees and cars.
 
 * Automated Car GPS Module semi-supervised Algorithm
 
- * Research Machine Learning image recognition algorithms as well as find appropriate datasets of cars driving.
-
-
+    * Research Machine Learning algorithm to find trends in GPS data and implement it.
 
 ## Achyut's responsible for the following tasks:
 
 * Automated Car Road Sign Detection Module unsupervised Algorithm
 
- * Research Machine Learning image recognition algorithms, as well as find a dataset that is composed of a variety of road signs. 
+    * Research Unsupervised AI Algorithm that can learn to differentiate several types of road signs and implement it.  
 
-* Automated Car Road Sign Detection Module unsupervised Algorithm
+* Automated Car Object Detection Module unsupervised Algorithm
+    * Research Machine Learning image recognition algorithm that can identify if there is an object or not on the road and implement it.
 
- * Research Machine Learning image recognition algorithms, as well as find a dataset that is composed of a variety of road signs. 
+* Automated Car GPS Module unsupervised Algorithm
+    * Research Numerical trending AI Algorithm that can find trends in GPS data and implement it.
 
 
