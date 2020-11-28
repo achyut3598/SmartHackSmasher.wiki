@@ -39,4 +39,15 @@
 * Automated Car GPS Module unsupervised Algorithm
     * Research Numerical trending AI Algorithm that can find trends in GPS data and implement it.
 
+## Shared Tasks
+* Anomaly Detection Modules
+    * Implement a rating system for each of the above Modules.  Each of these Object Detection Modules will compare the output of the 3 AI Algorithms in each module and output rather all is clear or if there is an issue and if so how severe it was. 
+
+* Output Controller
+    * Implement a system that takes the outputs of the anomaly detectors and analyzes them for a course of action depending on severity
+
+* Car Visualization Program
+
+    *For Demonstration Purposes, design a UI that shows the effects of the AI Modules and output controller by comparing a car that functions with it with one that functions without it.  
+
 
