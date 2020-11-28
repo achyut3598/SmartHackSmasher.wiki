@@ -52,9 +52,9 @@
 
 # Timeline
 | Task  | Primary Developer | Start Date  | End Date |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 # Effort Matrix
 ![](https://raw.githubusercontent.com/achyut3598/SmartHackSmasher/master/Timeline%20and%20Milestones/EffortMatrix.PNG)
