@@ -53,8 +53,21 @@
 # Timeline
 | Task  | Primary Developer | Start Date  | End Date |
 | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Road Sign Supervised  | Zach  | 10/3 | 11/6  |
+| Road Sign Semi-Supervised  | Matthew  | 10/3   | 11/6  |
+| Road Sign Unsupervised  | Achyut  | 10/3   | 11/6  |
+| Road Sign Anomaly Integration | Team  | 11/6  | 1/1  |
+| Object Detection Supervised  | Zach  | 1/1 | 2/1 |
+| Object Detection Semi-Supervised  | Matthew  | 1/1   | 2/1 |
+| Object Detection Unsupervised  | Achyut  | 1/1   | 2/1  |
+| Object Detection Anomaly Integration | Team  | 2/1  | 2/14  |
+| GPS Supervised  | Zach  | 2/14 | 3/1  |
+| GPS  Semi-Supervised  | Matthew  | 2/14   | 3/1   |
+| GPS  Unsupervised  | Achyut  | 2/14    | 3/1   |
+| GPS  Anomaly Integration | Team  | 3/1   | 3/8 |
+| Research Paper | Team  | 3/1   | 4/1  |
+| Output Controller | Team  | 3/1   |  4/1  |
+| Automated Car UI Demonstration | Team  | 3/1   | Presentation Date  |
 
 # Effort Matrix
 ![](https://raw.githubusercontent.com/achyut3598/SmartHackSmasher/master/Timeline%20and%20Milestones/EffortMatrix.PNG)
