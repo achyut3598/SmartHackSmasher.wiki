@@ -1,0 +1,1 @@
+At this time, no expenses exist for Smart Hack Smasher. All software, datasets, and research conducted has been free/open-source.
