@@ -16,7 +16,7 @@ Our repository, including code and creations, can be found here: https://github.
 * ### Meetings with Group Members
   * **08/29/2020 1300-1550** - General brainstorming and research.
   * **09/05/2020 1400-1445** - Research and discussion of papers.
-  * **09/11/2020 1100-1215** - Research and discussion of papers. Preliminary dataset exploration. (Specifically google heatmap)
+  * **09/11/2020 1100-1215** - Discussion of papers. Preliminary dataset exploration. (Specifically google heatmap)
   * **09/12/2020 1400-1500** - Dataset experimentation and research. (Specifically Waymo open dataset)
   * **09/20/2020 1100-1320** - Finalization of datasets and initial discussion of algorithms.
   * **09/23/2020 1330-1440** - Algorithm/dataset experimentation.
