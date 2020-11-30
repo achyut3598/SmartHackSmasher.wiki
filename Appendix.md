@@ -7,9 +7,9 @@ Our repository, including code and creations, can be found here: https://github.
 * ### Meetings with Project Advisor
   * **08/31/2020 900-1000** - General brainstorming meetings for ideas and direction.
   * **09/14/2020 1000-1100** - Discussion of research into machine learning, car automation, and security.
-  * **10/02/2020 1000-1100** - Discussion of algorithm research and datasets. Meeting moved from Monday to Friday due to reschedule.
+  * **10/02/2020 1000-1100** - Discussion of algorithm research and datasets. 
   * **10/16/2020 1000-1100** - Selection of algorithms and ideas on implementation.
-  * **11/16/2020 1000-1100** - Progress updates, discussion of roadblocks and solutions. Multiple meetings rescheduled due to timing conflicts.
+  * **11/16/2020 1000-1100** - Progress updates, discussion of roadblocks and solutions.
   * **11/24/2020 1000-1100** - Presentation of code and implementation of algorithms of traffic dataset.
   * **11/30/2020 1000-1100** - Wrap-up presentation of work done/project during semester.
 
