@@ -44,4 +44,20 @@ Our repository, including code and creations, can be found here: https://github.
 * https://diyrobocars.com/diy-robocars-oakland-warehouse-datasets/ 
 * http://www.cvl.isy.liu.se/en/research/datasets/amuse/
 * https://www.kaggle.com/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign
+* https://iopscience.iop.org/article/10.1149/1945-7111/ab67a8
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6983166/
+* https://towardsdatascience.com/the-mostly-complete-chart-of-neural-networks-explained-3fb6f2367464
+* https://medium.com/towards-artificial-intelligence/main-types-of-neural-networks-and-its-applications-tutorial-734480d7ec8e
+* https://www.mdpi.com/journal/sensors/special_issues/neural-networks-and-sensors
+* https://www.microsoft.com/en-us/download/details.aspx?id=52367&from=https%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fdownloads%2Fb16d359d-d164-469e-9fd4-daa38f2b2e13%2F
+* https://www.microsoft.com/en-us/research/publication/t-drive-trajectory-data-sample/?from=https%3A%2F%2Fresearch.microsoft.com%2Fapps%2Fpubs%2F%3Fid%3D152883
+* https://towardsdatascience.com/understanding-variational-autoencoders-vaes-f70510919f73
+https://www.ijcai.org/Proceedings/2017/0222.pdf
+* https://github.com/tensorflow/gan
+* https://stackabuse.com/image-recognition-in-python-with-tensorflow-and-keras/
+* https://www.kdnuggets.com/2019/08/introduction-image-segmentation-k-means-clustering.html
+* https://github.com/IBM/powerai-counting-cars/tree/master/data
+
+
+
 
