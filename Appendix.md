@@ -30,4 +30,18 @@ Our repository, including code and creations, can be found here: https://github.
   * **11/28/2020 1100-1130** - Algorithm/dataset experimentation, review, ideas for moving forward/December work.
 
 ## Citations/References
-TBA (Need to gather all of our papers from the google document.)
+* https://search-proquest-com.proxy.libraries.uc.edu/docview/2168028241?pq-origsite=summon
+* https://ieeexplore-ieee-org.proxy.libraries.uc.edu/document/8903691
+* https://ieeexplore-ieee-org.proxy.libraries.uc.edu/document/7917080
+* https://doaj-org.proxy.libraries.uc.edu/article/7ae8556d95f84e238fda0eea7843e9d6
+* https://www-sciencedirect-com.proxy.libraries.uc.edu/science/article/pii/S2214209620300371?via%3Dihub
+* https://www-sciencedirect-com.proxy.libraries.uc.edu/science/article/pii/S0045790620305723?via%3Dihub
+* https://www.researchgate.net/publication/331250940_Integrity_verification_of_Docker_containers_for_a_lightweight_cloud_environment
+* https://waymo.com/open
+* https://boxy-dataset.com/boxy/
+* https://unsupervised-llamas.com/llamas/
+* https://hci.iwr.uni-heidelberg.de/content/bosch-small-traffic-lights-dataset
+* https://diyrobocars.com/diy-robocars-oakland-warehouse-datasets/ 
+* http://www.cvl.isy.liu.se/en/research/datasets/amuse/
+* https://www.kaggle.com/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign
+
