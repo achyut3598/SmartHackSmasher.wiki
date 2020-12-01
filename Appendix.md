@@ -11,7 +11,7 @@ Our repository, including code and creations, can be found here: https://github.
   * **10/16/2020 1000-1100** - Selection of algorithms and ideas on implementation.
   * **11/16/2020 1000-1100** - Progress updates, discussion of roadblocks and solutions.
   * **11/24/2020 1000-1100** - Presentation of code and implementation of algorithms of traffic dataset.
-  * **11/30/2020 1000-1100** - Wrap-up presentation of work done/project during semester.
+  * **12/01/2020 1000-1100** - Wrap-up presentation of work done/project during semester.
 
 * ### Meetings with Group Members
   * **08/29/2020 1300-1550** - General brainstorming and research.
