@@ -15,11 +15,11 @@ The sections below are increasingly detailed views of these components and how S
 
 ## Design Diagram Level 1 (Mid Level)
 
-![](https://github.com/achyut3598/SmartHackSmasher/blob/master/Design_Diagrams/Design%201%20Updated.jpg)
+![](https://github.com/achyut3598/SmartHackSmasher/blob/master/Assignments/Design_Diagrams/Design%201%20Updated.jpg)
 
 ## Design Diagram Level 2 (Low Level)
 
-![](https://github.com/achyut3598/SmartHackSmasher/blob/master/Design_Diagrams/Design%202%20Updated.jpg)
+![](https://github.com/achyut3598/SmartHackSmasher/blob/master/Assignments/Design_Diagrams/Design%202%20Updated.jpg)
 
 ## Legend
 
