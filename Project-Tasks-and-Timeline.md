@@ -53,21 +53,20 @@
 # Timeline
 | Task  | Primary Developer | Start Date  | End Date |
 | ------------- | ------------- | ------------- | ------------- |
-| Road Sign Supervised  | Zach  | 10/3 | 11/6  |
-| Road Sign Semi-Supervised  | Matthew  | 10/3   | 11/6  |
-| Road Sign Unsupervised  | Achyut  | 10/3   | 11/6  |
-| Road Sign Anomaly Integration | Team  | 11/6  | 1/1  |
-| Object Detection Supervised  | Zach  | 1/1 | 2/1 |
-| Object Detection Semi-Supervised  | Matthew  | 1/1   | 2/1 |
-| Object Detection Unsupervised  | Achyut  | 1/1   | 2/1  |
-| Object Detection Anomaly Integration | Team  | 2/1  | 2/14  |
-| GPS Supervised  | Zach  | 2/14 | 3/1  |
-| GPS  Semi-Supervised  | Matthew  | 2/14   | 3/1   |
-| GPS  Unsupervised  | Achyut  | 2/14    | 3/1   |
-| GPS  Anomaly Integration | Team  | 3/1   | 3/8 |
-| Research Paper | Team  | 3/1   | 4/1  |
-| Output Controller | Team  | 3/1   |  4/1  |
-| Automated Car UI Demonstration | Team  | 3/1   | Presentation Date  |
+| Road Sign Supervised  | Zach  | 10/3 | 12/1 |
+| Road Sign Semi-Supervised  | Mathew  | 10/3   | 12/1  |
+| Road Sign Unsupervised  | Achyut  | 10/3   | 12/1  |
+| Road Sign Anomaly Integration | Team  | 3/1  | 3/21  |
+| Object Detection Supervised  | Zach  | 12/1 | 2/1 |
+| Object Detection Semi-Supervised  | Mathew  | 12/1   | 2/1 |
+| Object Detection Unsupervised  | Achyut  |12/1   | 2/1  |
+| Object Detection Anomaly Integration | Team  | 3/1  | 3/21  |
+| GPS  | Achyut  | 2/1   | 3/1   |
+| GPS  Anomaly Integration | Team  | 3/1   | 3/21 |
+| Research Paper | Team  | 4/1   | 4/21  |
+| Output Controller | Team  | 3/14   |  4/21  |
+| Automated Car AI Demo | Achyut + Mathew | 3/1   | 3/21|
+| Automated Car Unity Demo | Zach | 3/1   | 3/21|
 
 # Effort Matrix
 ![](https://raw.githubusercontent.com/achyut3598/SmartHackSmasher/master/Assignments/EffortMatrix.PNG)
