@@ -70,5 +70,5 @@
 | Automated Car UI Demonstration | Team  | 3/1   | Presentation Date  |
 
 # Effort Matrix
-![](https://raw.githubusercontent.com/achyut3598/SmartHackSmasher/master/Timeline%20and%20Milestones/EffortMatrix.PNG)
+![](https://raw.githubusercontent.com/achyut3598/SmartHackSmasher/master/Assignments/Timeline%20and%20Milestones/EffortMatrix.PNG)
 
