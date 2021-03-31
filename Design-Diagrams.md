@@ -11,7 +11,7 @@ The sections below are increasingly detailed views of these components and how S
 
 ## Design Diagram Level 0 (High Level)
 
-![](https://github.com/achyut3598/SmartHackSmasher/blob/master/Design_Diagrams/DesignDiagram0.jpg)
+![](https://github.com/achyut3598/SmartHackSmasher/blob/master/Assignments/Design_Diagrams/DesignDiagram0.jpg)
 
 ## Design Diagram Level 1 (Mid Level)
 
