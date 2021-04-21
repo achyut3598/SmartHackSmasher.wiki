@@ -1,3 +1,5 @@
+The following is the Final Design Report for Smart Hack Smasher.
+
 # Table of Contents
 1. [Project Description](https://github.com/achyut3598/SmartHackSmasher/wiki)
 2. [User Interface Specification](https://github.com/achyut3598/SmartHackSmasher/wiki/User-Interface-Specification)
