@@ -11,3 +11,7 @@ The following is the Final Design Report for Smart Hack Smasher.
     1. [Initial](https://github.com/achyut3598/SmartHackSmasher/wiki/Initial-Self-Assessments)
     2. [Final](https://github.com/achyut3598/SmartHackSmasher/wiki/Final-Self-Assessments)
 8. [Summary of Hours and Justification](https://github.com/achyut3598/SmartHackSmasher/wiki/Summary-of-Hours-and-Justification)
+
+## Notes
+For clarification, the user guide provided is for the backend system provided to self-driving car developers (the ideal customer) and not the demo shown at the expo.
+Our presentation was also updated from the one presented at the expo to reflect the presentation performed at the CEAS Showcase, which Smart Hack Smasher participated in.
